@@ -21,6 +21,13 @@ vim.keymap.set("n", "<Esc>", "<cmd>nohlsearch<cr>")
 vim.keymap.set({ "n", "v" }, "gh", "^", { desc = "Line start" })
 vim.keymap.set({ "n", "v" }, "gl", "$", { desc = "Line end" })
 
+-- Diagnostics: show message inline (off by default in 0.11), float on demand
+vim.diagnostic.config({ virtual_text = true, severity_sort = true })
+vim.keymap.set("n", "<leader>e", vim.diagnostic.open_float, { desc = "Show diagnostic" })
+
+-- LSP inlay hints (type/param hints), if the server provides them
+vim.lsp.inlay_hint.enable(true)
+
 -- Plugin manager (lazy.nvim)
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
 if not vim.uv.fs_stat(lazypath) then

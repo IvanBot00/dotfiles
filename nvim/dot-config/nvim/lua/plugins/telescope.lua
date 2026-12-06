@@ -5,6 +5,8 @@ return {
     keys = {
       { "<leader>ff", "<cmd>Telescope find_files<cr>", desc = "Find files" },
       { "<leader>fg", "<cmd>Telescope live_grep<cr>",  desc = "Grep" },
+      { "<leader>fs", "<cmd>Telescope git_status<cr>", desc = "Git changed files" },
+      { "<leader>fk", "<cmd>Telescope keymaps<cr>",    desc = "Keymaps" },
     },
   },
 }
