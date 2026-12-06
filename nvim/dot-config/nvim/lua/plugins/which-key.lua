@@ -6,6 +6,7 @@ return {
       { "<leader>f", group = "find" },
       { "<leader>h", group = "hunks" },
       { "<leader>g", group = "git diff" },
+      { "<leader>t", group = "tree" },
     },
   },
   keys = {
