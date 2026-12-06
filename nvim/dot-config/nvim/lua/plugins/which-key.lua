@@ -5,6 +5,7 @@ return {
     spec = {
       { "<leader>f", group = "find" },
       { "<leader>h", group = "hunks" },
+      { "<leader>g", group = "git diff" },
     },
   },
   keys = {
